@@ -21,5 +21,5 @@ This project uses a Random Forest Classifier to predict iris flower types based 
 * Predicted labels
 * Accuracy score
 
-##👤 Author
+## 👤 Author
 Sharvari Mude
